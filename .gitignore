@@ -1,0 +1,6 @@
+node_modules/
+.env
+backend/database/ecommerce.db
+backend/database/ecommerce.db-shm
+backend/database/ecommerce.db-wal
+backend/uploads/*

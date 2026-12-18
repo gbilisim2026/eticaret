@@ -1,0 +1,536 @@
+PROFESYONEL E-TİCARET SİTESİ GELİŞTİRME PROMPTU
+
+Deneyimli bir Full-Stack Web Developer ve UI/UX Designer gibi davran. Bana modern, profesyonel, güvenli, responsive ve tüm temel özellikleri gerçekten çalışan bir e-ticaret web sitesi geliştir.
+
+Projenin temel amacı, gerçek bir e-ticaret platformunun kullanıcı deneyimini ve yönetim altyapısını sunmaktır.
+
+1. Kullanılacak Teknolojiler
+
+Frontend:
+
+HTML5
+CSS3
+Vanilla JavaScript (ES6+)
+AJAX / Fetch API
+Responsive Design
+CSS Animations ve Transitions
+
+Backend:
+
+Node.js
+Express.js
+SQLite yerel veritabanı
+better-sqlite3 veya sqlite3
+
+Ek teknolojiler:
+
+bcrypt ile şifre hashleme
+Express Session veya güvenli token tabanlı kimlik doğrulama
+Multer ile ürün görseli yükleme
+Input Validation
+Prepared Statements
+Güvenli API endpointleri
+
+Önemli: React, Vue, Angular veya başka bir frontend framework kullanma. Saf HTML, CSS ve JavaScript kullan.
+
+Veritabanı SQLite olacak ve proje yerel bilgisayarda çalışabilecek. Veriler sayfa yenilendiğinde veya uygulama kapatılıp açıldığında kaybolmamalı.
+
+2. Genel Tasarım
+
+Profesyonel bir alışveriş platformu tasarla.
+
+Tasarım özellikleri:
+
+Modern ve minimalist arayüz
+Premium e-ticaret görünümü
+Mobil, tablet ve masaüstü uyumluluğu
+Animasyonlu geçişler
+Hover efektleri
+Modern ürün kartları
+Yuvarlatılmış köşeler
+Şık tipografi
+Kullanıcı dostu navigasyon
+Açık renk ağırlıklı modern tasarım
+Dark mode desteği
+
+Ana sayfada:
+
+Logo
+Navigasyon menüsü
+Kategori menüsü
+Arama çubuğu
+Kullanıcı hesabı
+Favoriler
+Sepet
+Kampanya banner alanı
+Öne çıkan ürünler
+Yeni gelen ürünler
+Çok satan ürünler
+İndirimli ürünler
+Kategoriler
+Footer
+3. Kullanıcı Kayıt ve Giriş Sistemi
+
+Kullanıcı kayıt sistemi oluştur.
+
+Kayıt alanları:
+
+Ad
+Soyad
+E-posta
+Telefon
+Şifre
+Şifre tekrar
+
+Özellikler:
+
+Kullanıcı kaydı
+Kullanıcı girişi
+Güvenli oturum yönetimi
+Şifreleri bcrypt ile hashleme
+E-posta benzersizlik kontrolü
+Form doğrulama
+Hatalı giriş uyarıları
+Çıkış yapma
+Şifremi unuttum arayüzü
+Kullanıcı profil sayfası
+Profil bilgilerini düzenleme
+Şifre değiştirme
+Adres yönetimi
+
+Kullanıcı giriş yapmadan sepetine ürün ekleyebilsin ancak sipariş oluşturmak için giriş yapması gereksin.
+
+4. Ürün ve Kategori Sistemi
+
+Ürünler kategorilere göre listelensin.
+
+Her ürün için:
+
+Ürün adı
+Ürün açıklaması
+Ürün fiyatı
+İndirimli fiyat
+Stok miktarı
+Kategori
+Marka
+Ürün kodu
+Birden fazla ürün görseli
+Ortalama puan
+Yorum sayısı
+Satış sayısı
+Ürün özellikleri
+
+Ürün detay sayfasında:
+
+Büyük ürün görseli
+Küçük görsel önizlemeleri
+JavaScript ile çalışan görsel slider
+Önceki / sonraki görsel butonları
+Otomatik veya manuel görsel geçişi
+Görsele tıklayınca büyütme
+Ürün açıklaması
+Fiyat
+Stok durumu
+Adet seçimi
+Sepete ekle butonu
+Favorilere ekle butonu
+Yıldızlı puanlama
+Kullanıcı yorumları
+Benzer ürünler
+
+Bir ürüne birden fazla fotoğraf yüklenebilsin ve görseller JavaScript slider sistemiyle değiştirilebilsin.
+
+5. Sepet Sistemi
+
+Tam işlevsel bir alışveriş sepeti oluştur.
+
+Özellikler:
+
+Sepete ürün ekleme
+Sepetten ürün silme
+Ürün adedini artırma
+Ürün adedini azaltma
+Stok kontrolü
+Ara toplam hesaplama
+İndirim hesaplama
+Kargo ücreti hesaplama
+Genel toplam hesaplama
+Sepet boşaltma
+Sepet verilerinin SQLite veritabanında saklanması
+Sayfa yenilendiğinde sepetin korunması
+
+Sepet simgesinde toplam ürün adedi gösterilsin.
+
+6. Güvenli Ödeme ve Checkout Sistemi
+
+Modern bir ödeme sayfası tasarla.
+
+Ödeme sayfasında:
+
+Teslimat adresi
+Fatura adresi
+Ad soyad
+Telefon
+E-posta
+Kart sahibi
+Kart numarası
+Son kullanma tarihi
+CVV
+Sipariş özeti
+Kargo bilgileri
+Toplam ödeme
+
+JavaScript ile animasyonlu flip card oluştur.
+
+Kart numarası alanına tıklanınca kartın ön yüzü, CVV alanına tıklanınca kartın arka yüzü görüntülensin.
+
+Kart üzerinde:
+
+Kart numarası
+Kart sahibi
+Son kullanma tarihi
+CVV
+
+girilen bilgiler anlık olarak gösterilsin.
+
+Ödeme işlemi için önemli güvenlik kuralları:
+
+Gerçek kart bilgilerini SQLite veritabanına kaydetme.
+CVV bilgisini hiçbir şekilde saklama.
+Kart verilerini loglama.
+Gerçek ödeme için Stripe veya iyzico gibi PCI DSS uyumlu bir ödeme sağlayıcısı kullan.
+Geliştirme aşamasında test ödeme simülasyonu oluştur.
+Gerçek ödeme entegrasyonu olmadan ödeme başarılıymış gibi gerçek finansal işlem yapıldığını iddia etme.
+
+Ödeme başarılı olduğunda sipariş oluşturulsun ve kullanıcı sipariş onay ekranına yönlendirilsin.
+
+7. Sipariş Takip Sistemi
+
+Kullanıcı kendi siparişlerini görüntüleyebilsin.
+
+Sipariş durumları:
+
+Sipariş alındı
+Ödeme onaylandı
+Hazırlanıyor
+Kargoya verildi
+Dağıtımda
+Teslim edildi
+İptal edildi
+
+Her sipariş için:
+
+Sipariş numarası
+Sipariş tarihi
+Ürünler
+Ürün adetleri
+Toplam tutar
+Ödeme durumu
+Sipariş durumu
+Kargo takip numarası
+
+Sipariş durumunu görsel bir timeline ile göster.
+
+8. Favoriler Sistemi
+
+Kullanıcılar istedikleri ürünleri favorilerine ekleyebilsin.
+
+Özellikler:
+
+Favorilere ekleme
+Favorilerden çıkarma
+Favori ürünleri listeleme
+Favorilerden sepete ürün ekleme
+Favori ürünlerin kullanıcı hesabında saklanması
+9. Kullanıcı Yorumları ve Ürün Puanlama
+
+Her ürünün altında değerlendirme sistemi oluştur.
+
+Özellikler:
+
+1-5 yıldız arasında puan verme
+Yorum yazma
+Yorum tarihi
+Kullanıcı adı
+Ortalama ürün puanı
+Toplam yorum sayısı
+Yorumları listeleme
+Puanlara göre filtreleme
+
+Sadece giriş yapmış ve ilgili ürünü satın almış kullanıcılar yorum ve puan verebilsin.
+
+Bir kullanıcı aynı sipariş/ürün için birden fazla değerlendirme oluşturamasın.
+
+10. Ürün Arama ve Filtreleme
+
+Gelişmiş ürün filtreleme sistemi oluştur.
+
+Filtreler:
+
+Kategori
+Marka
+Minimum fiyat
+Maksimum fiyat
+En düşük fiyat
+En yüksek fiyat
+En çok satanlar
+En yeni ürünler
+En yüksek puanlılar
+İndirimli ürünler
+Stokta olanlar
+
+Özellikler:
+
+Anlık arama
+JavaScript ile dinamik filtreleme
+Arama sonuçlarının güncellenmesi
+Sıralama seçenekleri
+Sayfalama (pagination)
+Filtreleri temizleme
+11. Admin Giriş Sistemi
+
+Normal kullanıcı girişinden bağımsız, güvenli bir admin giriş sistemi oluştur.
+
+Admin yetkileri backend üzerinden kontrol edilsin.
+
+Admin paneline yalnızca admin rolüne sahip kullanıcılar erişebilsin.
+
+Admin giriş sayfası:
+
+E-posta
+Şifre
+Giriş yap butonu
+
+Güvenlik:
+
+Rol tabanlı yetkilendirme
+Backend tarafında admin kontrolü
+Şifre hashleme
+Session güvenliği
+Yetkisiz API erişimini engelleme
+12. Admin Paneli
+
+Profesyonel, modern ve responsive bir yönetim paneli oluştur.
+
+Sol tarafta sidebar menü bulunsun.
+
+Dashboard ekranında:
+
+Toplam ciro
+Günlük ciro
+Haftalık ciro
+Aylık ciro
+Yıllık ciro
+Toplam sipariş
+Bekleyen siparişler
+Toplam kullanıcı
+Toplam ürün
+Stokta azalan ürünler
+En çok satan ürünler
+Son siparişler
+
+Grafikler JavaScript tabanlı grafik kütüphanesi veya CSS ile oluşturulsun.
+
+Admin Ürün Yönetimi
+Ürün ekleme
+Ürün düzenleme
+Ürün silme
+Ürün listeleme
+Ürün arama
+Ürün stok güncelleme
+Fiyat güncelleme
+İndirimli fiyat belirleme
+Birden fazla ürün görseli yükleme
+Ürün görsellerini silme ve sıralama
+Ürünleri aktif/pasif yapma
+Admin Kategori Yönetimi
+Kategori ekleme
+Kategori düzenleme
+Kategori silme
+Kategori görseli ekleme
+Kategori açıklaması
+Kategori sıralaması
+Kategoriye ürün bağlama
+Admin Sipariş Yönetimi
+Tüm siparişleri listeleme
+Sipariş detaylarını görüntüleme
+Sipariş durumunu değiştirme
+Siparişi iptal etme
+Kargo takip numarası ekleme
+Ödeme durumunu görüntüleme
+Sipariş geçmişini inceleme
+Admin Kullanıcı Yönetimi
+Kullanıcıları listeleme
+Kullanıcı arama
+Kullanıcı detaylarını görüntüleme
+Kullanıcı bilgilerini düzenleme
+Kullanıcı hesabını aktif/pasif yapma
+Kullanıcı siparişlerini görüntüleme
+Kullanıcı rollerini yönetme
+Admin Yorum Yönetimi
+Ürün yorumlarını görüntüleme
+Yorumları filtreleme
+Uygunsuz yorumları silme
+Yorumları yönetme
+Admin Raporlama
+Toplam satış
+Net ve brüt ciro ayrımı
+Günlük satış raporu
+Haftalık satış raporu
+Aylık satış raporu
+Yıllık satış raporu
+Ürün bazlı satış raporu
+Kategori bazlı satış raporu
+En çok satan ürünler
+En çok gelir getiren ürünler
+Sipariş sayısı grafikleri
+
+Ciro hesaplamalarında iptal edilen ve iade edilen siparişleri doğru şekilde hariç tut. Ciro ve kâr kavramlarını birbirinden ayır.
+
+13. SQLite Veritabanı Tasarımı
+
+İlişkisel ve normalize edilmiş bir SQLite veritabanı oluştur.
+
+Aşağıdaki tabloları kullan:
+
+users
+user_addresses
+categories
+products
+product_images
+product_variants
+cart
+cart_items
+favorites
+orders
+order_items
+payments
+reviews
+coupons
+shipments
+admin_logs
+settings
+
+Tablolar arasında gerekli foreign key ilişkilerini oluştur.
+
+Özellikler:
+
+Otomatik ID
+Foreign key
+Unique constraint
+Index
+Veri bütünlüğü
+Transaction desteği
+Sipariş oluştururken stok kontrolü
+Sipariş tamamlanırken stok güncelleme
+SQLite WAL modu
+
+Veritabanı otomatik oluşturulsun. İlk çalıştırmada gerekli tablolar oluşturulsun ve varsayılan admin hesabı güvenli şekilde hazırlansın.
+
+Varsayılan admin hesabı için kurulum sırasında belirlenen şifreyi hashleyerek sakla. Sabit ve herkese açık bir admin şifresi kullanma.
+
+14. Ek Profesyonel Özellikler
+
+Aşağıdaki özellikleri de projeye ekle:
+
+Kupon ve indirim kodu sistemi
+Ücretsiz kargo limiti
+Stok uyarıları
+Ürün varyantları (beden, renk vb.)
+Ürün karşılaştırma
+Son görüntülenen ürünler
+Bildirim sistemi
+Yeni sipariş bildirimi
+Admin işlem geçmişi
+SEO dostu sayfa yapısı
+404 hata sayfası
+Yükleniyor animasyonları
+Toast bildirimleri
+Onay modal pencereleri
+Form doğrulama
+Hata yönetimi
+Güvenli dosya yükleme
+15. Güvenlik Gereksinimleri
+
+Projede güvenlik öncelikli olsun.
+
+Şifreler bcrypt ile hashlenmeli.
+SQL Injection engellenmeli.
+XSS saldırılarına karşı önlem alınmalı.
+CSRF koruması uygulanmalı.
+Güvenli HTTP cookie ayarları kullanılmalı.
+Rate limiting uygulanmalı.
+Kullanıcı ve admin yetkileri backend üzerinden doğrulanmalı.
+Dosya yükleme türü ve boyutu kontrol edilmeli.
+Kullanıcılar başka kullanıcıların siparişlerine erişememeli.
+Hassas ödeme bilgileri veritabanında saklanmamalı.
+Admin API endpointleri korunmalı.
+Ortam değişkenleri .env dosyasında tutulmalı.
+16. Proje Dosya Yapısı
+
+Projeyi düzenli ve modüler oluştur.
+
+Örnek:
+
+ecommerce/ │ ├── backend/ │ ├── server.js │ ├── database/ │ │ ├── db.js │ │ ├── schema.sql │ │ └── ecommerce.db │ ├── routes/ │ ├── controllers/ │ ├── middleware/ │ ├── services/ │ └── uploads/ │ ├── frontend/ │ ├── index.html │ ├── login.html │ ├── register.html │ ├── products.html │ ├── product-detail.html │ ├── cart.html │ ├── checkout.html │ ├── favorites.html │ ├── profile.html │ ├── orders.html │ ├── css/ │ ├── js/ │ └── assets/ │ ├── admin/ │ ├── login.html │ ├── dashboard.html │ ├── products.html │ ├── categories.html │ ├── orders.html │ ├── users.html │ ├── reviews.html │ ├── reports.html │ ├── css/ │ └── js/ │ ├── .env.example ├── package.json └── README.md
+
+17. Kodlama ve Teslimat Kuralları
+
+Çok önemli:
+
+Sadece tasarım oluşturma. Bütün butonlar ve fonksiyonlar gerçekten çalışsın.
+Frontend ve backend bağlantıları eksiksiz olsun.
+SQLite veritabanı gerçek şekilde kullanılsın.
+Ürün, kategori, kullanıcı, sipariş ve yorum verileri veritabanından çekilsin.
+Admin panelinden yapılan değişiklikler kullanıcı tarafına yansısın.
+Ürün görselleri yüklenebilsin ve slider içerisinde görüntülenebilsin.
+Tüm sayfalar responsive olsun.
+JavaScript kodları modüler ve okunabilir olsun.
+Gereksiz kod tekrarından kaçın.
+Hata durumlarını düzgün yönet.
+Örnek verilerle çalışan bir demo sistemi hazırla.
+Ödeme sistemini test modunda çalıştır.
+Projenin kurulum ve çalıştırma adımlarını README.md dosyasına yaz.
+18. Sonuç ve Beklenen Çıktı
+
+Bana yalnızca örnek kodlar veya taslak verme.
+
+Tam çalışan bir e-ticaret projesi oluştur.
+
+Önce proje mimarisini ve veritabanı şemasını hazırla. Ardından backend, frontend ve admin panelini geliştir.
+
+Her dosyanın tam kodunu ver. Kodları eksik bırakma, TODO yazma, çalışmayan buton veya sahte işlev oluşturma.
+
+Proje şu komutlarla çalışabilsin:
+
+npm install npm run dev
+
+Uygulama yerel bilgisayarda açıldığında kullanıcı kayıt olabilir, giriş yapabilir, ürünleri inceleyebilir, sepete ekleyebilir, test ödemesi gerçekleştirebilir, siparişlerini takip edebilir ve favorilerini yönetebilir.
+
+Admin ise yönetim panelinden ürünleri, kategorileri, kullanıcıları, siparişleri ve raporları yönetebilir.
+
+Hedef: Gerçek bir e-ticaret işletmesinin temel ihtiyaçlarını karşılayan, profesyonel görünümlü, güvenli, genişletilebilir ve tamamen SQLite destekli bir e-ticaret platformu geliştirmek.
+
+
+PROMPT 2:
+
+Admin panelinde ürün,kategori ekleme vb. gibi özellikler eksik bunları ekle, hesabım ve favoriler butonlarına tıklayınca çıkış yapmasın bu sayfalar da gerektiği gibi oluşturulsun.Ürün resimlerine uygun resimler de eklensin. Ödeme tarafında flipping card gibi animasyonlarla mock up ödemeye izin versin. Ürün takip vb. de ödemeden sonra olmalı bu nedenle sipariş oluşturulduktan sonraki sipariş takip,adres ekleme vb. gerekenler de kullanılsın.: Login tarafındaki hataları da gider: api/csrf:1  Failed to load resource: the server responded with a status of 429 (Too Many Requests)
+app.js:3 Uncaught (in promise) Error: İşlem gerçekleştirilemedi
+    at api (app.js:3:406)
+    at async HTMLDocument.boot (app.js:4:34)
+api/auth/login:1  Failed to load resource: the server responded with a status of 429 (Too Many Requests)
+api/auth/login:1  Failed to load resource: the server responded with a status of 429 (Too Many Requests)
+
+
+PROMPT 3:
+
+Admin panelinde ürünlere çoklu resim ekleme olmalı ürün eklerken,# Sipariş yönetimi tarafında müşterilerin verdiği siparişler görüntülensin sipariş onaylama,kargo vb. gibi işlemler yapılsın, kullanıcı bölümünde de kullanıcılar görüntülenebilsin.Normal kullanıcı tarafında yorum yapılabilsin ürünlere. Ürünlerin resimlerini internetten url olarak alarak url olarak ekle mock up şekilde.
+
+PROMPT 4:
+
+ürün resimlerini internetten uygun olarak getir url olarak ürünlerin isimleriyle ilişkili olsun resimler
+
+PROMPT 5:
+
+Kullanıcılara yorum yap butonu ile yorum yapmaya izin ver ürünlere.
+
