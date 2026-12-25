@@ -534,3 +534,10 @@ PROMPT 5:
 
 Kullanıcılara yorum yap butonu ile yorum yapmaya izin ver ürünlere.
 
+PROMPT 6:
+
+resimler ürünlerle ilgili olsun yazan ürünlerle ilgili
+
+PROMPT 7:
+
+şu an hiç resim gelmiyor

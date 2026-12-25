@@ -117,13 +117,17 @@ if (!db.prepare('SELECT id FROM products LIMIT 1').get()) {
   });
 }
 
-const suitableImages = {};
-for (let productId = 1; productId <= 9; productId++) {
-  const files = fs.readdirSync(uploadDir).filter(file => file.startsWith(`product-${productId}-`) && file.endsWith('.jpg')).sort();
-  if (files.length) {
-    suitableImages[productId] = files.map(file => `/uploads/${file}`);
-  }
-}
+const suitableImages = {
+  1: ['/uploads/product-1.svg'],
+  2: ['/uploads/product-2.svg'],
+  3: ['/uploads/product-3.svg'],
+  4: ['/uploads/product-4.svg'],
+  5: ['/uploads/product-5.svg'],
+  6: ['/uploads/product-6.svg'],
+  7: ['/uploads/product-7.svg'],
+  8: ['/uploads/product-8.svg'],
+  9: ['/uploads/product-9.svg']
+};
 for (const [productId, urls] of Object.entries(suitableImages)) {
   db.prepare('DELETE FROM product_images WHERE product_id=?').run(Number(productId));
   urls.forEach((url, index) => db.prepare('INSERT INTO product_images(product_id,url,sort_order) VALUES (?,?,?)').run(Number(productId), url, index));
